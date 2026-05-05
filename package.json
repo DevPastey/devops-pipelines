@@ -1,0 +1,25 @@
+{
+  "name": "devops-pipelines",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "tsx test.ts",
+    "dev": "tsx index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DevPastey/devops-pipelines.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DevPastey/devops-pipelines/issues"
+  },
+  "homepage": "https://github.com/DevPastey/devops-pipelines#readme",
+  "dependencies": {
+    "tsx": "^4.21.0"
+  }
+}
